@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<solver>
+    <solutionClass>com.hospital.orscheduler.model.SurgeryScheduleSolution</solutionClass>
+    <entityClass>com.hospital.orscheduler.model.SurgeryAssignment</entityClass>
+    <scoreDirectorFactory>
+        <constraintProviderClass>com.hospital.orscheduler.solver.OrSchedulingConstraintProvider</constraintProviderClass>
+    </scoreDirectorFactory>
+    <termination>
+        <secondsSpentLimit>30</secondsSpentLimit>
+    </termination>
+</solver>
