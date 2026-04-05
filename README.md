@@ -37,6 +37,40 @@ Access: `http://localhost:3000`
 - Analytics + dashboard with Recharts
 - Sample data loader for 5 ORs, 12 surgeons, 20 staff, 50 historical cases
 
-## Notes
-- Full OR-Tools / MIP and advanced respect of equipment/staff availability is stubbed for demonstration.
-- You can extend `OptimizationService` to use OptaPlanner with constraints for production readiness.
+## Deployment
+
+### Prerequisites
+- Java 17+
+- Maven
+- Node.js 16+
+- PostgreSQL (or use H2 for quick start)
+
+### Backend Setup
+1. Set up PostgreSQL database:
+   - Create database: `or_scheduler`
+   - Update `backend/src/main/resources/application.properties` with your credentials.
+2. Build and run:
+   ```
+   cd backend
+   mvn clean package
+   mvn spring-boot:run
+   ```
+   - Runs on http://localhost:8080
+
+### Frontend Setup
+1. Install dependencies and run:
+   ```
+   cd frontend
+   npm install
+   npm run dev
+   ```
+   - Runs on http://localhost:3000
+
+### Production Deployment
+- Backend: Deploy to cloud (e.g., Heroku, AWS Elastic Beanstalk).
+- Frontend: Build with `npm run build` and deploy to static hosting (e.g., Vercel, Netlify).
+- Use a reverse proxy (e.g., Nginx) to serve both on the same domain.
+
+## Usage
+- Access the app at http://localhost:3000
+- Use the dashboard to optimize schedules and allocate emergencies.

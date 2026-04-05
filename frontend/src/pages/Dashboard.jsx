@@ -96,6 +96,20 @@ export default function Dashboard() {
         </ul>
       </div>
 
+      {/* Emergency Allocation */}
+      <div className="bg-red-50 border-l-4 border-red-500 p-6 rounded-lg shadow-md">
+        <h3 className="font-bold text-lg text-red-800 mb-4">🚨 Emergency Case Allocation</h3>
+        <p className="text-red-700 mb-4">
+          For urgent cases that need immediate scheduling. This will reschedule existing cases if needed.
+        </p>
+        <a
+          href="/emergency"
+          className="bg-red-600 hover:bg-red-700 text-white font-bold px-6 py-3 rounded-lg transition inline-block"
+        >
+          Allocate Emergency Case
+        </a>
+      </div>
+
       {/* Raw Metrics */}
       <div className="bg-slate-100 p-4 rounded-lg">
         <h3 className="font-bold text-sm text-gray-800 mb-2">Raw Analytics Data</h3>
